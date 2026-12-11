@@ -1,0 +1,9 @@
+{
+  "name": "day-8-task-2-accessibility-a11y-library",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test"
+  }
+}
